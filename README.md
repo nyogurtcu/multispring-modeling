@@ -1,8 +1,9 @@
-# Multispring-Project
-
+## Multispring Modeling Project.
 Objective: Solving the equilibrium equation Ku=f.
 
 Method: Direct Stiffness Method using 1D linear elements.
 
 Boundary Conditions: "Essential" (Dirichlet) boundary conditions by partitioning the matrix.
 
+## Project Details
+ME322, Fall 2025, Prof. Ganatos & Prof. Zhao, CCNY.
